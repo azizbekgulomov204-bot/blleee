@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Azizbek | Portfolio</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="./ww.css">
+
+    <!-- Remix Icon -->
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<!--==================================
+      MOUSE GLOW
+===================================-->
+
+<div class="mouse-glow"></div>
+
+<!--==================================
+      PARTICLES
+===================================-->
+
+<div class="particles">
+
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+
+</div>
+
+<!--==================================
+      CURSOR TRAIL
+===================================-->
+
+<div class="cursor-trail"></div>
+
+<!--==================================
+      THEME BUTTON
+===================================-->
+
+<button id="theme-toggle">
+
+<i class="ri-moon-line"></i>
+
+</button>
+
+<!--==================================
+      SETTINGS PANEL
+===================================-->
+
+<div class="settings-panel">
+
+<h3>
+
+Settings
+
+</h3>
+
+<div class="setting-item">
+
+<span>
+
+Dark Mode
+
+</span>
+
+<input type="checkbox" id="darkMode">
+
+</div>
+
+<div class="setting-item">
+
+<span>
+
+Animation
+
+</span>
+
+<input type="checkbox" checked>
+
+</div>
+
+<div class="setting-item">
+
+<span>
+
+Particles
+
+</span>
+
+<input type="checkbox" checked>
+
+</div>
+
+</div>
+
+<!--==================================
+      SETTINGS BUTTON
+===================================-->
+
+<div class="settings-btn">
+
+<i class="ri-settings-3-fill"></i>
+
+</div>
+
+<!--==================================
+      SCROLL PROGRESS
+===================================-->
+
+<div class="progress-bar">
+
+<div class="progress"></div>
+
+</div>
+
+<!--==================================
+      EASTER EGG
+===================================-->
+
+<div id="easter-egg">
+
+🚀 Welcome Developer 🚀
+
+</div>
+
+<!--==================================
+      MUSIC BUTTON
+===================================-->
+
+<button class="music-btn">
+
+<i class="ri-volume-up-fill"></i>
+
+</button>
+
+<!--==================================
+      AUDIO
+===================================-->
+
+<audio id="bgMusic" loop>
+
+<source src="assets/music/music.mp3" type="audio/mpeg">
+
+</audio>
+
+<!--==================================
+      PRELOADER TEXT
+===================================-->
+
+<div id="loading-text">
+
+Loading Portfolio...
+
+</div>
+
+<!--==================================
+      DECORATION
+===================================-->
+
+<div class="circle-one"></div>
+
+<div class="circle-two"></div>
+
+<div class="circle-three"></div>
+
+<!--==================================
+      JAVASCRIPT LIBRARIES
+===================================-->
+
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+
+<!--==================================
+      MAIN JS
+===================================-->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
+<body>
+
+<!--================ Loader ================-->
+
+<div id="loader">
+
+    <div class="circle"></div>
+
+</div>
+
+<!--================ Cursor ================-->
+
+<div class="cursor"></div>
+
+<div class="cursor2"></div>
+
+<!--================ Navbar ================-->
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<h2>Azizbek.</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu">
+
+<i class="ri-menu-3-line"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!--================ Hero ================-->
+
+<section id="home" class="hero">
+
+<div class="hero-left">
+
+<h4>Hello 👋</h4>
+
+<h1>
+
+I'm
+
+<span>Azizbek</span>
+
+</h1>
+
+<h2>
+
+Frontend Developer
+
+</h2>
+
+<p>
+
+I build modern websites with HTML CSS JavaScript and creative animations.
+
+</p>
+
+<div class="hero-btn">
+
+<a href="#">Download CV</a>
+
+<a href="#contact">Hire Me</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="image-box">
+
+<!-- ===================== -->
+
+<!-- O'Z RASMINGIZNI SHU YERGA QO'YASIZ -->
+
+<!-- assets/images/me.png -->
+
+<!-- ===================== -->
+
+<img src="assets/images/me.png" alt="Profile">
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ Floating Shapes ================-->
+
+<div class="shape shape1"></div>
+
+<div class="shape shape2"></div>
+
+<div class="shape shape3"></div>
+
+<!--================ About ================-->
+
+<section id="about">
+
+<div class="container">
+
+<div class="about-image">
+
+<!-- Rasm -->
+
+<img src="assets/images/about.png">
+
+</div>
+
+<div class="about-text">
+
+<h5>About Me</h5>
+
+<h2>
+
+Creative Frontend Developer
+
+</h2>
+
+<p>
+
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+Consequatur nemo maiores culpa.
+
+</p>
+
+<div class="about-info">
+
+<div>
+
+<h3>2+</h3>
+
+<span>Years Experience</span>
+
+</div>
+
+<div>
+
+<h3>25+</h3>
+
+<span>Projects</span>
+
+</div>
+
+<div>
+
+<h3>15+</h3>
+
+<span>Clients</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ Skills ================-->
+
+<section id="skills">
+
+<h2 class="title">
+
+Skills
+
+</h2>
+
+<div class="skill-container">
+
+<div class="skill-card">
+
+<i class="ri-html5-fill"></i>
+
+<h3>HTML5</h3>
+
+</div>
+
+<div class="skill-card">
+
+<i class="ri-css3-fill"></i>
+
+<h3>CSS3</h3>
+
+</div>
+
+<div class="skill-card">
+
+<i class="ri-javascript-fill"></i>
+
+<h3>JavaScript</h3>
+
+</div>
+
+<div class="skill-card">
+
+<i class="ri-reactjs-line"></i>
+
+<h3>React</h3>
+
+</div>
+
+<div class="skill-card">
+
+<i class="ri-github-fill"></i>
+
+<h3>GitHub</h3>
+
+</div>
+
+<div class="skill-card">
+
+<i class="ri-code-box-fill"></i>
+
+<h3>Responsive</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ Projects ================-->
+
+<section id="projects">
+
+<h2 class="title">
+
+Latest Projects
+
+</h2>
+
+<div class="project-container">
+
+<div class="project-card">
+
+<img src="assets/images/project1.png">
+
+<h3>Portfolio Website</h3>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+<div class="project-card">
+
+<img src="assets/images/project2.png">
+
+<h3>Dashboard</h3>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+<div class="project-card">
+
+<img src="assets/images/project3.png">
+
+<h3>E-commerce</h3>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ Contact ================-->
+
+<section id="contact">
+
+<h2>
+
+Contact Me
+
+</h2>
+
+<form>
+
+<input type="text" placeholder="Name">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Message"></textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<!--==============================
+        SERVICES
+===============================-->
+
+<section id="services">
+
+    <h2 class="title">My Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-card">
+
+            <i class="ri-code-s-slash-line"></i>
+
+            <h3>Frontend Development</h3>
+
+            <p>
+                Responsive and modern websites using
+                HTML, CSS and JavaScript.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="ri-layout-4-line"></i>
+
+            <h3>UI / UX Design</h3>
+
+            <p>
+                Beautiful interfaces with modern
+                animations and user experience.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="ri-smartphone-line"></i>
+
+            <h3>Responsive Design</h3>
+
+            <p>
+                Mobile, Tablet and Desktop
+                compatible websites.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==============================
+        EXPERIENCE
+===============================-->
+
+<section id="experience">
+
+<h2 class="title">Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h3>2024</h3>
+
+<h4>Started Web Development</h4>
+
+<p>
+Learned HTML and CSS fundamentals.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>2025</h3>
+
+<h4>JavaScript Developer</h4>
+
+<p>
+Built responsive websites and UI projects.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>2026</h3>
+
+<h4>Frontend Developer</h4>
+
+<p>
+Creating premium portfolio websites with animations.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==============================
+        EDUCATION
+===============================-->
+
+<section id="education">
+
+<h2 class="title">
+
+Education
+
+</h2>
+
+<div class="education-container">
+
+<div class="edu-card">
+
+<i class="ri-graduation-cap-fill"></i>
+
+<h3>Frontend Course</h3>
+
+<p>
+
+HTML, CSS, JavaScript
+
+</p>
+
+</div>
+
+<div class="edu-card">
+
+<i class="ri-book-open-line"></i>
+
+<h3>Self Learning</h3>
+
+<p>
+
+Learning through projects and documentation.
+
+</p>
+
+</div>
+
+<div class="edu-card">
+
+<i class="ri-global-line"></i>
+
+<h3>English</h3>
+
+<p>
+
+Improving English for international freelancing.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==============================
+        STATISTICS
+===============================-->
+
+<section id="stats">
+
+<div class="stats-container">
+
+<div class="stat-card">
+
+<h2>20+</h2>
+
+<p>
+
+Projects
+
+</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>15+</h2>
+
+<p>
+
+Happy Clients
+
+</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>2+</h2>
+
+<p>
+
+Years Learning
+
+</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>100%</h2>
+
+<p>
+
+Passion
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--====================================
+        CERTIFICATES
+=====================================-->
+
+<section id="certificates">
+
+    <h2 class="title">Certificates</h2>
+
+    <div class="certificate-container">
+
+        <div class="certificate-card">
+
+            <i class="ri-award-fill"></i>
+
+            <h3>HTML & CSS</h3>
+
+            <p>Frontend Development Certificate</p>
+
+        </div>
+
+        <div class="certificate-card">
+
+            <i class="ri-medal-fill"></i>
+
+            <h3>JavaScript</h3>
+
+            <p>JavaScript Programming</p>
+
+        </div>
+
+        <div class="certificate-card">
+
+            <i class="ri-trophy-fill"></i>
+
+            <h3>Responsive Design</h3>
+
+            <p>Modern Responsive Websites</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--====================================
+        GALLERY
+=====================================-->
+
+<section id="gallery">
+
+    <h2 class="title">Gallery</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+
+            <img src="assets/images/gallery1.jpg" alt="">
+
+        </div>
+
+        <div class="gallery-item">
+
+            <img src="assets/images/gallery2.jpg" alt="">
+
+        </div>
+
+        <div class="gallery-item">
+
+            <img src="assets/images/gallery3.jpg" alt="">
+
+        </div>
+
+        <div class="gallery-item">
+
+            <img src="assets/images/gallery4.jpg" alt="">
+
+        </div>
+
+        <div class="gallery-item">
+
+            <img src="assets/images/gallery5.jpg" alt="">
+
+        </div>
+
+        <div class="gallery-item">
+
+            <img src="assets/images/gallery6.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--====================================
+        TESTIMONIALS
+=====================================-->
+
+<section id="testimonials">
+
+    <h2 class="title">Testimonials</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <img src="assets/images/client1.jpg" alt="">
+
+            <h3>John Smith</h3>
+
+            <span>Web Client</span>
+
+            <p>
+                Excellent work.
+                Very clean design and professional coding.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="assets/images/client2.jpg" alt="">
+
+            <h3>Michael</h3>
+
+            <span>Business Owner</span>
+
+            <p>
+                Fast delivery and beautiful website.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="assets/images/client3.jpg" alt="">
+
+            <h3>Emma</h3>
+
+            <span>Designer</span>
+
+            <p>
+                Amazing portfolio with smooth animations.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--====================================
+        BRANDS
+=====================================-->
+
+<section id="brands">
+
+<h2 class="title">
+
+Trusted Technologies
+
+</h2>
+
+<div class="brand-container">
+
+<div class="brand-box">
+
+<i class="ri-html5-fill"></i>
+
+</div>
+
+<div class="brand-box">
+
+<i class="ri-css3-fill"></i>
+
+</div>
+
+<div class="brand-box">
+
+<i class="ri-javascript-fill"></i>
+
+</div>
+
+<div class="brand-box">
+
+<i class="ri-reactjs-line"></i>
+
+</div>
+
+<div class="brand-box">
+
+<i class="ri-github-fill"></i>
+
+</div>
+
+<div class="brand-box">
+
+<i class="ri-nodejs-fill"></i>
+
+</div>
+
+</div>
+
+</section>
+
+<!--====================================
+        GITHUB
+=====================================-->
+
+<section id="github">
+
+<h2 class="title">
+
+GitHub Activity
+
+</h2>
+
+<div class="github-box">
+
+<h2>
+
+150+
+
+</h2>
+
+<p>
+
+GitHub Commits
+
+</p>
+
+<h2>
+
+25+
+
+</h2>
+
+<p>
+
+Repositories
+
+</p>
+
+<h2>
+
+1000+
+
+</h2>
+
+<p>
+
+Contribution Hours
+
+</p>
+
+</div>
+
+</section>
+
+<!--====================================
+        DOWNLOAD CV
+=====================================-->
+
+<section id="download">
+
+<div class="download-box">
+
+<h2>
+
+Let's Build Something Amazing Together
+
+</h2>
+
+<p>
+
+Download my latest resume or contact me.
+
+</p>
+
+<a href="#">
+
+Download CV
+
+</a>
+
+</div>
+
+</section>
+
+<!--==================================
+            FAQ
+===================================-->
+
+<section id="faq">
+
+    <h2 class="title">Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+
+            <div class="faq-question">
+
+                <h3>What services do you provide?</h3>
+
+                <i class="ri-add-line"></i>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+                    I create modern responsive websites,
+                    landing pages and portfolio websites.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <div class="faq-question">
+
+                <h3>Do you create responsive websites?</h3>
+
+                <i class="ri-add-line"></i>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+                    Yes. Every website works perfectly on
+                    mobile, tablet and desktop.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <div class="faq-question">
+
+                <h3>Which technologies do you use?</h3>
+
+                <i class="ri-add-line"></i>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+
+                    HTML, CSS, JavaScript, React,
+                    GitHub and modern frontend tools.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==================================
+          PRICING
+===================================-->
+
+<section id="pricing">
+
+<h2 class="title">
+
+Pricing
+
+</h2>
+
+<div class="pricing-container">
+
+<div class="price-card">
+
+<h3>Basic</h3>
+
+<h1>$50</h1>
+
+<ul>
+
+<li>Landing Page</li>
+
+<li>Responsive</li>
+
+<li>Source Code</li>
+
+</ul>
+
+<a href="#">Choose Plan</a>
+
+</div>
+
+<div class="price-card premium">
+
+<h3>Professional</h3>
+
+<h1>$150</h1>
+
+<ul>
+
+<li>Portfolio Website</li>
+
+<li>Animation</li>
+
+<li>Responsive</li>
+
+<li>Contact Form</li>
+
+</ul>
+
+<a href="#">Choose Plan</a>
+
+</div>
+
+<div class="price-card">
+
+<h3>Business</h3>
+
+<h1>$300</h1>
+
+<ul>
+
+<li>Multi Page</li>
+
+<li>Dashboard</li>
+
+<li>SEO Ready</li>
+
+<li>Support</li>
+
+</ul>
+
+<a href="#">Choose Plan</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==================================
+            BLOG
+===================================-->
+
+<section id="blog">
+
+<h2 class="title">
+
+Latest Articles
+
+</h2>
+
+<div class="blog-container">
+
+<div class="blog-card">
+
+<img src="assets/images/blog1.jpg">
+
+<h3>
+
+How I Build Modern Websites
+
+</h3>
+
+<p>
+
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+</p>
+
+</div>
+
+<div class="blog-card">
+
+<img src="assets/images/blog2.jpg">
+
+<h3>
+
+Top CSS Animations
+
+</h3>
+
+<p>
+
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+</p>
+
+</div>
+
+<div class="blog-card">
+
+<img src="assets/images/blog3.jpg">
+
+<h3>
+
+JavaScript Tricks
+
+</h3>
+
+<p>
+
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==================================
+         NEWSLETTER
+===================================-->
+
+<section id="newsletter">
+
+<div class="newsletter-box">
+
+<h2>
+
+Subscribe Newsletter
+
+</h2>
+
+<p>
+
+Receive updates about my latest projects.
+
+</p>
+
+<form>
+
+<input type="email"
+
+placeholder="Your Email">
+
+<button>
+
+Subscribe
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!--==================================
+        SOCIAL LINKS
+===================================-->
+
+<section id="social-links">
+
+<h2 class="title">
+
+Follow Me
+
+</h2>
+
+<div class="social">
+
+<a href="#"><i class="ri-github-fill"></i></a>
+
+<a href="#"><i class="ri-instagram-line"></i></a>
+
+<a href="#"><i class="ri-linkedin-box-fill"></i></a>
+
+<a href="#"><i class="ri-telegram-fill"></i></a>
+
+<a href="#"><i class="ri-youtube-fill"></i></a>
+
+</div>
+
+</section>
+
+<!--==================================
+      VIDEO SECTION
+===================================-->
+
+<section id="video">
+
+<h2 class="title">
+
+Showreel
+
+</h2>
+
+<div class="video-box">
+
+<img src="assets/images/video.jpg">
+
+<div class="play-btn">
+
+<i class="ri-play-fill"></i>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==================================
+       BACK TO TOP
+===================================-->
+
+<div class="top">
+
+<i class="ri-arrow-up-line"></i>
+
+</div>
+
+<!--==================================
+      ANIMATED STARS
+===================================-->
+
+<div class="stars">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<!--==================================
+      THREE.JS CANVAS
+===================================-->
+
+<div id="three-container"></div>
+
+<!--==================================
+   MEDIAPIPE CAMERA
+===================================-->
+
+<video
+
+id="camera"
+
+autoplay
+
+playsinline
+
+style="display:none">
+
+</video>
+
+<canvas
+
+id="hand-canvas"
+
+style="display:none">
+
+</canvas>
+
+<!--================ Footer ================-->
+
+<footer>
+
+<h2>Azizbek.</h2>
+
+<p>
+
+© 2026 All Rights Reserved
+
+</p>
+
+</footer>
+
+<script src="./js.js"></script>
+
+</body>
+
+</html>
